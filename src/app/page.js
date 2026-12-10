@@ -165,22 +165,13 @@ export default function Home() {
       <section className="section tinted" id="video-highlights" aria-labelledby="video-heading">
         <div className="wrap">
           <div className="section-title">
-            <p className="eyebrow">Instagram</p>
             <h2 id="video-heading">Video highlights</h2>
           </div>
-          <ul className="reel-grid">
-            {instagramReels.map((id, index) => {
-              const url = `https://www.instagram.com/reel/${id}/`;
-              return <li className="reel-card" key={id}>
-                <iframe src={`${url}embed/`} title={`Mehndi by Siddharth Instagram reel ${index + 1}`} loading="lazy" allowFullScreen />
-                <a className="text-link" href={url}>Watch on Instagram<span className="sr-only"> (reel {index + 1})</span></a>
-              </li>;
-            })}
+          <ul className="reel-strip" tabIndex={0} aria-label="Instagram Reels, scroll horizontally">
+            {instagramReels.map((id, index) => <li className="reel-card" key={id}>
+              <iframe src={`https://www.instagram.com/reel/${id}/embed/`} title={`Mehndi by Siddharth Instagram reel ${index + 1}`} loading="lazy" allowFullScreen />
+            </li>)}
           </ul>
-          <div className="actions">
-            <a className="button outline" href={`${business.instagram}reels/`}><Camera size={18} aria-hidden="true" /> More reels on Instagram</a>
-            <a className="text-link" href={business.instagram}>Follow {business.instagramHandle}</a>
-          </div>
         </div>
       </section>
 
