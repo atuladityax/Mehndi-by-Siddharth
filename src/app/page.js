@@ -71,7 +71,7 @@ export default function Home() {
           </div>
           <div className="hero-media">
             <Visual photo={heroPhoto} label="Bridal photograph · development placeholder" className="hero-visual" priority />
-            {heroPhoto?.credit && <p className="hero-credit">Style inspiration · <a href={heroPhoto.source}>{heroPhoto.credit} on Pexels</a></p>}
+            {heroPhoto && <p className="hero-caption">Style inspiration</p>}
           </div>
         </div>
       </section>

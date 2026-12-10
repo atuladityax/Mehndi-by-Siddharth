@@ -60,8 +60,7 @@ section, [id] { scroll-margin-top: 6rem; }
 .hero-visual { min-height: 27rem; border-radius: 49% 49% 0 0 / 35% 35% 0 0; }
 .hero-visual.photo, .hero-visual.placeholder { aspect-ratio: 4 / 5; }
 .hero-visual.placeholder { background: #5b2331; color: #efd099; }
-.hero-credit { margin-top: .5rem; color: var(--muted); font-size: .8125rem; text-align: right; }
-.hero-credit a { text-decoration: underline; text-underline-offset: .2em; }
+.hero-caption { margin-top: .5rem; color: var(--muted); font-size: .8125rem; text-align: right; }
 .placeholder { display: grid; place-items: center; aspect-ratio: 4 / 5; background: #e9d6bc; color: #623744; }
 .placeholder figcaption { position: absolute; bottom: 1rem; inset-inline: .6rem; text-align: center; font-size: .79rem; }
 .ornament, .artist-mark { display: grid; place-items: center; }

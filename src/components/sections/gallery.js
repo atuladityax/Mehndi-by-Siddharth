@@ -39,7 +39,7 @@ export default function Gallery({ categories, portfolio, label = 'portfolio' }) 
       if (event.key === 'ArrowRight') move(1);
     }}>
       <button type="button" className="lightbox-close" aria-label="Close photo" onClick={() => dialog.current.close()}><X /></button>
-      {active && <><Visual photo={active} sizes="90vw" /><p aria-live="polite">{active.title} · {index + 1} of {entries.length}{active.credit && ` · Photo by ${active.credit} on Pexels`}</p></>}
+      {active && <><Visual photo={active} sizes="90vw" /><p aria-live="polite">{active.title} · {index + 1} of {entries.length}</p></>}
       {entries.length > 1 && <div className="lightbox-controls">
         <button type="button" aria-label="Previous photo" onClick={() => move(-1)}><ChevronLeft /></button>
         <button type="button" aria-label="Next photo" onClick={() => move(1)}><ChevronRight /></button>
