@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://atuladityax.github.io/Mehndi-by-Siddharth/sitemap.xml
