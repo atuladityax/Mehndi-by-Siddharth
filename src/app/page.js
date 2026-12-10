@@ -4,7 +4,7 @@ import Gallery from '../components/sections/gallery';
 import Enquiry from '../components/sections/enquiry';
 import { Flower, Visual } from '../components/visual';
 import { business } from '../config/business';
-import { categories, heroPhoto, portfolio, portrait, services, testimonials } from '../data/content';
+import { categories, heroPhoto, justdialRating, portfolio, portrait, services, testimonials } from '../data/content';
 import { emailLink, serviceLink, whatsappLink } from '../utils/contact';
 
 const address = `${business.address}, ${business.locality}, ${business.region} ${business.postalCode}`;
@@ -64,7 +64,7 @@ function StructuredData() {
 export default function Home() {
   return <>
     <a className="skip" href="#main">Skip to content</a>
-    <Header bookingLink={chat || '#contact'} hasReviews={testimonials.length > 0} />
+    <Header bookingLink={chat || '#contact'} />
     <main id="main">
       <StructuredData />
       <section className="hero" id="home">
@@ -147,16 +147,20 @@ export default function Home() {
         </div>
       </section>
 
-      {!!testimonials.length && <section className="section" id="reviews">
+      <section className="section" id="reviews">
         <div className="wrap">
-          <SectionTitle eyebrow="Reviews" title="From clients" />
+          <SectionTitle eyebrow="Customer feedback" title="Reviews & ratings" />
+          <div className="rating-card">
+            <p className="rating-score"><strong>{justdialRating.score}</strong> / 5</p>
+            <p>Justdial rating index based on {justdialRating.count} ratings across the web.</p>
+            <a className="button outline" href={business.justdial}>Read reviews on Justdial</a>
+          </div>
           {testimonials.map(({ quote, name, source }) => <figure className="testimonial" key={quote}>
             <blockquote>{quote}</blockquote>
             {(name || source) && <figcaption>{source ? <a href={source}>{name || 'Read the original review'}</a> : name}</figcaption>}
           </figure>)}
-          <a className="text-link" href={business.justdial}>Read reviews on Justdial</a>
         </div>
-      </section>}
+      </section>
 
       <section className="social-strip" aria-label="Instagram">
         <div className="wrap social-inner">
@@ -204,7 +208,7 @@ export default function Home() {
           <div><a className="wordmark" href="#home"><Flower /><span>Mehndi <i>By Siddharth</i></span></a><p>Bridal and occasion mehndi in Samastipur, Bihar.</p></div>
           <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
-          <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a id="review-profile" href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
+          <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Havop. All rights reserved.</p>
       </div>

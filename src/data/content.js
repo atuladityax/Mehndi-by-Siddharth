@@ -14,3 +14,4 @@ export const portrait = null;
 
 // Approved entries use { quote, name, source }.
 export const testimonials = [];
+export const justdialRating = { score: 4.7, count: 80 };

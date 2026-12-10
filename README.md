@@ -19,7 +19,7 @@ Open http://localhost:3000 during development. The production build writes to `o
 
 - Update verified numbers, email, map and directories in `src/config/business.js`. Enter WhatsApp with its country code and the phone number in international format. Direct contact links and the enquiry form appear when their details are supplied.
 - Store approved original WebP or AVIF photos in `public/images/`. Add records in `src/data/content.js` with `src` (for example `/images/bridal-lotus.webp`), `alt`, intrinsic `width` and `height`, `title` and `category`. Use the same photo shape for the hero, portrait and service cards. Resize photos and strip unnecessary metadata before adding them.
-- Update the confirmed services and approved testimonials in `src/data/content.js`. The testimonials section appears once it has entries.
+- Update confirmed services, the Justdial rating index and any approved testimonials in `src/data/content.js`.
 - The public facts come from Justdial, Dream Wedding Hub and the bridal directory linked in the business configuration. Original artwork, a portrait and testimonial permissions are pending. The gallery and hero show labelled development placeholders.
 
 ## SEO and static hosting

@@ -4,9 +4,9 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Flower } from './visual';
 
-export default function Header({ bookingLink, hasReviews }) {
+export default function Header({ bookingLink }) {
   const [open, setOpen] = useState(false);
-  const links = [['Home', 'home'], ['About', 'about'], ['Services', 'services'], ['Portfolio', 'portfolio'], ['Reviews', hasReviews ? 'reviews' : 'review-profile'], ['Contact', 'contact']];
+  const links = [['Home', 'home'], ['About', 'about'], ['Services', 'services'], ['Portfolio', 'portfolio'], ['Reviews', 'reviews'], ['Contact', 'contact']];
 
   return <header className="site-header" onKeyDown={(event) => {
     if (open && event.key === 'Escape') {

@@ -102,6 +102,10 @@ section, [id] { scroll-margin-top: 6rem; }
 .steps h3 { margin-block: .55rem; }
 .steps p { color: #f5e3dc; }
 .testimonial { border-left: 2px solid var(--gold); padding-left: 1rem; margin-block: 1rem; }
+.rating-card { display: grid; justify-items: start; gap: .8rem; max-width: 34rem; padding: clamp(1rem, 4vw, 2rem); border: 1px solid var(--line); background: var(--ivory); }
+.rating-card p { margin: 0; }
+.rating-score { color: var(--wine); font-family: var(--serif); font-size: 1.5rem; line-height: 1; }
+.rating-score strong { font-size: 3.25rem; font-weight: 650; }
 .social-strip { border-bottom: 1px solid var(--line); padding-block: 1.55rem; }
 .social-inner, .social-inner > div { display: flex; align-items: center; gap: 1rem; justify-content: space-between; }
 .social-inner h2 { font-size: clamp(1.35rem, 4vw, 2.55rem); overflow-wrap: anywhere; }
