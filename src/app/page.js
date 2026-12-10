@@ -107,9 +107,7 @@ export default function Home() {
             <SectionTitle eyebrow="Portfolio" title="Siddharth’s work" />
             <Gallery categories={categories} portfolio={portfolio} />
           </>}
-          <SectionTitle eyebrow="Design references" title="Mehndi inspiration">
-            <p>Stock photography from Pexels. Explore Siddharth’s own designs on Instagram.</p>
-          </SectionTitle>
+          <SectionTitle eyebrow="Design references" title="Mehndi inspiration" />
           <Gallery categories={categories.filter((category) => inspirationPhotos.some((photo) => photo.category === category))} portfolio={inspirationPhotos} label="design inspiration" />
           <a className="button outline" href={business.instagram}><Camera size={18} aria-hidden="true" /> See Siddharth’s work on Instagram</a>
         </div>
@@ -189,6 +187,14 @@ export default function Home() {
             </div>
             {chat && <Enquiry services={services} />}
           </div>
+          {business.mapEmbed && <iframe
+            className="contact-map"
+            src={business.mapEmbed}
+            title="Google map showing the location of Mehndi By Siddharth"
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />}
         </div>
       </section>
     </main>

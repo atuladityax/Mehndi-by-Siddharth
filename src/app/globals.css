@@ -129,6 +129,7 @@ section, [id] { scroll-margin-top: 6rem; }
 .reel-card iframe { display: block; width: 100%; aspect-ratio: 5 / 9; min-height: 34rem; border: 0; border-radius: inherit; background: #fff; }
 .contact address { display: flex; gap: .6rem; font-style: normal; }
 .contact address svg { flex-shrink: 0; color: var(--wine); }
+.contact-map { grid-column: 1 / -1; display: block; width: 100%; height: clamp(17rem, 42vw, 26rem); border: 1px solid var(--line); border-radius: .75rem; background: var(--paper); }
 .enquiry { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
 .enquiry label { display: grid; gap: .35rem; font-weight: 600; font-size: .875rem; }
 .enquiry input, .enquiry select, .enquiry textarea { min-height: 44px; padding: .65rem; border: 1px solid #ab9179; background: var(--paper); width: 100%; font-size: 1rem; }
