@@ -156,7 +156,7 @@ export default function Home() {
           <div className="section-title">
             <h2 id="video-heading">Video highlights</h2>
           </div>
-          <ul className="reel-strip" tabIndex={0} aria-label="Instagram Reels, scroll horizontally">
+          <ul className="reel-grid" aria-label="Instagram Reels">
             {instagramReels.map((id, index) => <li className="reel-card" key={id}>
               <iframe src={`https://www.instagram.com/reel/${id}/embed/`} title={`Mehndi by Siddharth Instagram reel ${index + 1}`} loading="lazy" allowFullScreen />
             </li>)}
