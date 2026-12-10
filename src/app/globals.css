@@ -74,8 +74,10 @@ section, [id] { scroll-margin-top: 6rem; }
 .artist-mark { min-height: 15rem; background: var(--green); color: #f0d39b; border-radius: 50% 50% 0 0 / 64% 64% 0 0; width: min(100%, 20rem); justify-self: center; }
 .artist-mark svg { width: 6rem; height: 6rem; }
 .visual.artist-portrait {
-  aspect-ratio: 1;
-  border-radius: 48% 48% 0 0 / 37% 37% 0 0;
+  width: min(100%, 26rem);
+  justify-self: center;
+  aspect-ratio: 10 / 9;
+  border-radius: 48% 48% .75rem .75rem / 44% 44% .75rem .75rem;
   background: #e9d6bc;
 }
 .artist-portrait img { object-fit: contain; object-position: center bottom; }
