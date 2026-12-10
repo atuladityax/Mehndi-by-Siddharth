@@ -4,7 +4,7 @@ import { useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { Visual } from '../visual';
 
-export default function Gallery({ categories, portfolio }) {
+export default function Gallery({ categories, portfolio, label = 'portfolio' }) {
   const [filter, setFilter] = useState('All');
   const [index, setIndex] = useState(0);
   const dialog = useRef(null);
@@ -20,7 +20,7 @@ export default function Gallery({ categories, portfolio }) {
   }
 
   return <>
-    <div className="filters" role="group" aria-label="Filter portfolio">
+    <div className="filters" role="group" aria-label={`Filter ${label}`}>
       {['All', ...categories].map((category) => <button key={category} type="button" aria-pressed={filter === category} onClick={() => {
         setIndex(0);
         setFilter(category);
@@ -34,12 +34,12 @@ export default function Gallery({ categories, portfolio }) {
       }}><Visual photo={item} sizes="(max-width: 700px) 100vw, 33vw" /><span>{item.title}</span></button>)}
     </div>
     {!entries.length && <p role="status">No photos in this category yet.</p>}
-    <dialog className="lightbox" ref={dialog} aria-label="Portfolio photo" onClose={() => trigger.current?.focus()} onKeyDown={(event) => {
+    <dialog className="lightbox" ref={dialog} aria-label={`Photo from ${label}`} onClose={() => trigger.current?.focus()} onKeyDown={(event) => {
       if (event.key === 'ArrowLeft') move(-1);
       if (event.key === 'ArrowRight') move(1);
     }}>
       <button type="button" className="lightbox-close" aria-label="Close photo" onClick={() => dialog.current.close()}><X /></button>
-      {active && <><Visual photo={active} sizes="90vw" /><p aria-live="polite">{active.title} · {index + 1} of {entries.length}</p></>}
+      {active && <><Visual photo={active} sizes="90vw" /><p aria-live="polite">{active.title} · {index + 1} of {entries.length}{active.credit && ` · Photo by ${active.credit} on Pexels`}</p></>}
       {entries.length > 1 && <div className="lightbox-controls">
         <button type="button" aria-label="Previous photo" onClick={() => move(-1)}><ChevronLeft /></button>
         <button type="button" aria-label="Next photo" onClick={() => move(1)}><ChevronRight /></button>

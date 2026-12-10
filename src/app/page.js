@@ -4,7 +4,7 @@ import Gallery from '../components/sections/gallery';
 import Enquiry from '../components/sections/enquiry';
 import { Flower, Visual } from '../components/visual';
 import { business } from '../config/business';
-import { categories, heroPhoto, instagramReels, justdialRating, portfolio, portrait, services, testimonials } from '../data/content';
+import { categories, heroPhoto, inspirationPhotos, instagramReels, justdialRating, portfolio, portrait, services, testimonials } from '../data/content';
 import { emailLink, serviceLink, whatsappLink } from '../utils/contact';
 
 const address = `${business.address}, ${business.locality}, ${business.region} ${business.postalCode}`;
@@ -100,11 +100,15 @@ export default function Home() {
 
       <section className="section" id="portfolio">
         <div className="wrap">
-          <SectionTitle eyebrow="Portfolio" title="The designs">
-            {!portfolio.length && <p>For published designs, visit Siddharth’s Instagram profile.</p>}
+          {portfolio.length > 0 && <>
+            <SectionTitle eyebrow="Portfolio" title="Siddharth’s work" />
+            <Gallery categories={categories} portfolio={portfolio} />
+          </>}
+          <SectionTitle eyebrow="Design references" title="Mehndi inspiration">
+            <p>Stock photography from Pexels. Explore Siddharth’s own designs on Instagram.</p>
           </SectionTitle>
-          <Gallery categories={categories} portfolio={portfolio} />
-          <a className="button outline" href={business.instagram}><Camera size={18} aria-hidden="true" /> View more on Instagram</a>
+          <Gallery categories={categories.filter((category) => inspirationPhotos.some((photo) => photo.category === category))} portfolio={inspirationPhotos} label="design inspiration" />
+          <a className="button outline" href={business.instagram}><Camera size={18} aria-hidden="true" /> See Siddharth’s work on Instagram</a>
         </div>
       </section>
 

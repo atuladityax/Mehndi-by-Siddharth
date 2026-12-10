@@ -9,6 +9,38 @@ export const categories = ['Bridal', 'Traditional', 'Arabic', 'Contemporary'];
 
 // Approved entries use { src, alt, width, height, category, title }.
 export const portfolio = [];
+export const inspirationPhotos = [
+  {
+    src: '/images/wedding-motif-mehndi.webp',
+    alt: 'Wedding portraits, rings and floral borders in mehndi on both palms and forearms',
+    width: 880, height: 1320, category: 'Bridal',
+    title: 'Wedding portraits', credit: 'viresh studio',
+  },
+  {
+    src: '/images/paisley-palm-mehndi.webp',
+    alt: 'Matching paisleys and a diamond lattice on two palms framed by bangles',
+    width: 880, height: 1320, category: 'Traditional',
+    title: 'Paisley and lattice', credit: 'Darshan Dave',
+  },
+  {
+    src: '/images/rose-palm-mehndi.webp',
+    alt: 'Dark red rose and paisley mehndi on palms resting against embroidered fabric',
+    width: 956, height: 1320, category: 'Bridal',
+    title: 'Rose motifs', credit: 'Syed Qaarif Andrabi',
+  },
+  {
+    src: '/images/figurative-palm-mehndi.webp',
+    alt: 'Two raised hands with detailed portrait and floral motifs in fresh henna',
+    width: 880, height: 1320, category: 'Bridal',
+    title: 'Figurative palm mehndi', credit: 'Bonaventure Fernandez',
+  },
+  {
+    src: '/images/lattice-foot-mehndi.webp',
+    alt: 'Fresh henna with lattice and floral details on feet resting on yellow fabric',
+    width: 1320, height: 880, category: 'Traditional',
+    title: 'Floral foot mehndi', credit: 'Vijay Deep Singh',
+  },
+];
 export const heroPhoto = null;
 export const portrait = {
   src: '/images/siddharth-cutout.webp',

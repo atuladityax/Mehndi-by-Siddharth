@@ -21,7 +21,7 @@ Open http://localhost:3000 during development. The production build writes to `o
 - Store approved original WebP or AVIF photos in `public/images/`. Add records in `src/data/content.js` with `src` (for example `/images/bridal-lotus.webp`), `alt`, intrinsic `width` and `height`, `title` and `category`. Use the same photo shape for the hero, portrait and service cards. Resize photos and strip unnecessary metadata before adding them.
 - Update confirmed services, the Justdial rating index and any approved testimonials in `src/data/content.js`.
 - Update `instagramReels` in `src/data/content.js` with the IDs of public business-account Reels that allow embedding. The page uses lazy-loaded Instagram embeds in a responsive grid.
-- The public facts come from Justdial, Dream Wedding Hub and the bridal directory linked in the business configuration. Original portfolio artwork and testimonial permissions are pending. The gallery and hero show labelled development placeholders.
+- The public facts come from Justdial, Dream Wedding Hub and the bridal directory linked in the business configuration. The design inspiration gallery contains credited Pexels photos. Original portfolio artwork and testimonial permissions are pending, and the hero shows a labelled development placeholder.
 
 ## SEO and static hosting
 
