@@ -69,7 +69,7 @@ section, [id] { scroll-margin-top: 6rem; }
 .section { padding-block: clamp(3.5rem, 7vw, 7rem); }
 .section-title { margin-bottom: 2rem; }
 .section-title > p:last-child:not(.eyebrow) { margin-top: .8rem; }
-.split, .faq-grid { display: grid; grid-template-columns: .82fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.split { display: grid; grid-template-columns: .82fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .split p { max-width: 43ch; }
 .artist-mark { min-height: 15rem; background: var(--green); color: #f0d39b; border-radius: 50% 50% 0 0 / 64% 64% 0 0; width: min(100%, 20rem); justify-self: center; }
 .artist-mark svg { width: 6rem; height: 6rem; }
@@ -127,14 +127,6 @@ section, [id] { scroll-margin-top: 6rem; }
 .reel-card { min-width: 0; background: var(--paper); border: 1px solid var(--line); border-radius: .75rem; }
 .reel-card { scroll-snap-align: start; }
 .reel-card iframe { display: block; width: 100%; aspect-ratio: 5 / 9; min-height: 34rem; border: 0; border-radius: inherit; background: #fff; }
-.faq-grid { align-items: start; }
-.accordion details { border-bottom: 1px solid var(--line); }
-.accordion details:first-child { border-top: 1px solid var(--line); }
-.accordion summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; list-style: none; padding: .95rem 0; font-weight: 650; }
-.accordion summary::-webkit-details-marker { display: none; }
-.accordion svg { flex-shrink: 0; color: var(--wine); }
-.accordion [open] svg { transform: rotate(180deg); }
-.accordion p { color: var(--muted); padding: 0 1.25rem 1rem 0; }
 .contact address { display: flex; gap: .6rem; font-style: normal; }
 .contact address svg { flex-shrink: 0; color: var(--wine); }
 .enquiry { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
@@ -162,7 +154,7 @@ section, [id] { scroll-margin-top: 6rem; }
 @media (max-width: 620px) {
   .reel-strip { grid-auto-columns: min(88%, 23rem); }
   .wrap { width: min(100% - 2rem, 76rem); }
-  .hero-grid, .split, .faq-grid { grid-template-columns: 1fr; }
+  .hero-grid, .split { grid-template-columns: 1fr; }
   .hero h1 { font-size: clamp(3.75rem, 14vw, 5.75rem); }
   .hero-visual { width: min(100%, 25rem); justify-self: center; }
   .artist-mark { display: none; }

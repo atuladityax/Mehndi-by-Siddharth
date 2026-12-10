@@ -1,4 +1,4 @@
-import { CalendarDays, Camera, ChevronDown, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { CalendarDays, Camera, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import Header from '../components/header';
 import Gallery from '../components/sections/gallery';
 import Enquiry from '../components/sections/enquiry';
@@ -9,17 +9,6 @@ import { emailLink, serviceLink, whatsappLink } from '../utils/contact';
 
 const address = `${business.address}, ${business.locality}, ${business.region} ${business.postalCode}`;
 const chat = whatsappLink();
-
-const questions = [
-  ['How can I book bridal mehndi?', 'Share your wedding date, venue and the designs you have in mind. Siddharth can confirm availability, pricing and how to reserve your date.'],
-  ['How early should I book for my wedding?', 'Get in touch once you know your wedding date so you can check availability and discuss timing.'],
-  ['Do you offer customised mehndi designs?', 'Share the motifs and reference images you like when you enquire so Siddharth can discuss what can be included.'],
-  ['What are your bridal mehndi charges?', 'Enquire with your date and the designs you would like for a quote.'],
-  ['Do you provide mehndi for family members?', 'Include how many family members need mehndi and what styles they prefer so Siddharth can confirm availability.'],
-  ['Do you travel outside Samastipur?', 'Share your venue and town when you enquire to check whether travel can be arranged.'],
-  ['How can I check availability?', 'Send your event date, time and venue through the contact links below.'],
-  ['How should I care for my mehndi after application?', 'Let the paste dry before touching it. Ask Siddharth when to remove it and what aftercare to follow for the paste used.'],
-];
 
 const steps = [
   ['Get in touch', chat ? 'Send Siddharth a message on WhatsApp.' : 'Enquire through Instagram.'],
@@ -175,18 +164,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" id="faq">
-        <div className="wrap faq-grid">
-          <SectionTitle eyebrow="FAQ" title="Before you book" />
-          <div className="accordion">
-            {questions.map(([question, answer]) => <details key={question}>
-              <summary>{question}<ChevronDown size={19} aria-hidden="true" /></summary>
-              <p>{answer}</p>
-            </details>)}
-          </div>
-        </div>
-      </section>
-
       <section className="section tinted" id="contact">
         <div className="wrap split contact">
           <div>
@@ -212,7 +189,7 @@ export default function Home() {
       <div className="wrap">
         <div className="footer-grid">
           <div><a className="wordmark" href="#home"><Flower /><span>Mehndi <i>By Siddharth</i></span></a><p>Bridal and occasion mehndi in Samastipur, Bihar.</p></div>
-          <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#video-highlights">Video highlights</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+          <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#video-highlights">Video highlights</a><a href="#contact">Contact</a></nav>
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
           <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
         </div>
