@@ -206,7 +206,7 @@ export default function Home() {
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
           <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a id="review-profile" href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
         </div>
-        <p className="copyright">© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
+        <p className="copyright">© {new Date().getFullYear()} Havop. All rights reserved.</p>
       </div>
     </footer>
     {chat && <a className="floating-chat" href={chat} aria-label="Chat on WhatsApp"><MessageCircle aria-hidden="true" /></a>}
