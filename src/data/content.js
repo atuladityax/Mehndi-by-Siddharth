@@ -10,7 +10,12 @@ export const categories = ['Bridal', 'Traditional', 'Arabic', 'Contemporary'];
 // Approved entries use { src, alt, width, height, category, title }.
 export const portfolio = [];
 export const heroPhoto = null;
-export const portrait = null;
+export const portrait = {
+  src: '/images/siddharth-portrait.webp',
+  alt: 'Siddharth wearing a checked jacket',
+  width: 1080,
+  height: 1440,
+};
 
 // Approved entries use { quote, name, source }.
 export const testimonials = [];
