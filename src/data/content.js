@@ -21,4 +21,4 @@ export const portrait = {
 export const testimonials = [];
 export const justdialRating = { score: 4.7, count: 80 };
 
-export const instagramReels = ['Dgkt4T0TgA8', 'DdNr2mOzmAf', 'Dcv47t3TFw0'];
+export const instagramReels = ['Dgkt4T0TgA8', 'DbLUZtiTR7o', 'DbKlpWxTOWu'];
