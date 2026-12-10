@@ -4,7 +4,7 @@ import Gallery from '../components/sections/gallery';
 import Enquiry from '../components/sections/enquiry';
 import { Flower, Visual } from '../components/visual';
 import { business } from '../config/business';
-import { categories, heroPhoto, justdialRating, portfolio, portrait, services, testimonials } from '../data/content';
+import { categories, heroPhoto, instagramReels, justdialRating, portfolio, portrait, services, testimonials } from '../data/content';
 import { emailLink, serviceLink, whatsappLink } from '../utils/contact';
 
 const address = `${business.address}, ${business.locality}, ${business.region} ${business.postalCode}`;
@@ -162,10 +162,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="social-strip" aria-label="Instagram">
-        <div className="wrap social-inner">
-          <div><Camera size={25} aria-hidden="true" /><h2>{business.instagramHandle}</h2></div>
-          <a className="button outline" href={business.instagram}>Follow on Instagram</a>
+      <section className="section tinted" id="video-highlights" aria-labelledby="video-heading">
+        <div className="wrap">
+          <div className="section-title">
+            <p className="eyebrow">Instagram</p>
+            <h2 id="video-heading">Video highlights</h2>
+          </div>
+          <ul className="reel-grid">
+            {instagramReels.map((id, index) => {
+              const url = `https://www.instagram.com/reel/${id}/`;
+              return <li className="reel-card" key={id}>
+                <iframe src={`${url}embed/`} title={`Mehndi by Siddharth Instagram reel ${index + 1}`} loading="lazy" allowFullScreen />
+                <a className="text-link" href={url}>Watch on Instagram<span className="sr-only"> (reel {index + 1})</span></a>
+              </li>;
+            })}
+          </ul>
+          <div className="actions">
+            <a className="button outline" href={`${business.instagram}reels/`}><Camera size={18} aria-hidden="true" /> More reels on Instagram</a>
+            <a className="text-link" href={business.instagram}>Follow {business.instagramHandle}</a>
+          </div>
         </div>
       </section>
 
@@ -206,7 +221,7 @@ export default function Home() {
       <div className="wrap">
         <div className="footer-grid">
           <div><a className="wordmark" href="#home"><Flower /><span>Mehndi <i>By Siddharth</i></span></a><p>Bridal and occasion mehndi in Samastipur, Bihar.</p></div>
-          <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+          <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#video-highlights">Video highlights</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
           <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
         </div>

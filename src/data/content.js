@@ -20,3 +20,5 @@ export const portrait = {
 // Approved entries use { quote, name, source }.
 export const testimonials = [];
 export const justdialRating = { score: 4.7, count: 80 };
+
+export const instagramReels = ['Dgkt4T0TgA8', 'DdNr2mOzmAf', 'Dcv47t3TFw0'];

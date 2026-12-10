@@ -81,7 +81,7 @@ section, [id] { scroll-margin-top: 6rem; }
   background: #e9d6bc;
 }
 .artist-portrait img { object-fit: contain; object-position: center bottom; }
-.tinted, .social-strip { background: #f8eee2; }
+.tinted { background: #f8eee2; }
 .service-grid, .gallery-grid, .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .service-card { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; padding: 1.25rem; background: var(--paper); border: 1px solid var(--line); }
 .service-card > svg { color: var(--wine); }
@@ -115,10 +115,10 @@ section, [id] { scroll-margin-top: 6rem; }
 .rating-card p { margin: 0; }
 .rating-score { color: var(--wine); font-family: var(--serif); font-size: 1.5rem; line-height: 1; }
 .rating-score strong { font-size: 3.25rem; font-weight: 650; }
-.social-strip { border-bottom: 1px solid var(--line); padding-block: 1.55rem; }
-.social-inner, .social-inner > div { display: flex; align-items: center; gap: 1rem; justify-content: space-between; }
-.social-inner h2 { font-size: clamp(1.35rem, 4vw, 2.55rem); overflow-wrap: anywhere; }
-.social-inner svg { flex-shrink: 0; color: var(--wine); }
+.reel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.reel-card { min-width: 0; background: var(--paper); border: 1px solid var(--line); border-radius: .75rem; }
+.reel-card iframe { display: block; width: 100%; height: clamp(27rem, 46vw, 39rem); border: 0; border-radius: .75rem .75rem 0 0; background: #fff; }
+.reel-card .text-link { margin-inline: 1rem; }
 .faq-grid { align-items: start; }
 .accordion details { border-bottom: 1px solid var(--line); }
 .accordion details:first-child { border-top: 1px solid var(--line); }
@@ -157,7 +157,6 @@ section, [id] { scroll-margin-top: 6rem; }
   .hero h1 { font-size: clamp(3.75rem, 14vw, 5.75rem); }
   .hero-visual { width: min(100%, 25rem); justify-self: center; }
   .artist-mark { display: none; }
-  .social-inner { flex-wrap: wrap; }
   .wordmark { font-size: clamp(1.2rem, 5.7vw, 1.65rem); white-space: normal; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
