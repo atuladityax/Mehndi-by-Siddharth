@@ -73,8 +73,12 @@ section, [id] { scroll-margin-top: 6rem; }
 .split p { max-width: 43ch; }
 .artist-mark { min-height: 15rem; background: var(--green); color: #f0d39b; border-radius: 50% 50% 0 0 / 64% 64% 0 0; width: min(100%, 20rem); justify-self: center; }
 .artist-mark svg { width: 6rem; height: 6rem; }
-.visual.artist-portrait { aspect-ratio: 4 / 5; }
-.artist-portrait img { object-position: center 24%; transform: scale(1.14); transform-origin: center 28%; }
+.visual.artist-portrait {
+  aspect-ratio: 1;
+  border-radius: 48% 48% 0 0 / 37% 37% 0 0;
+  background: #e9d6bc;
+}
+.artist-portrait img { object-fit: contain; object-position: center bottom; }
 .tinted, .social-strip { background: #f8eee2; }
 .service-grid, .gallery-grid, .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .service-card { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; padding: 1.25rem; background: var(--paper); border: 1px solid var(--line); }

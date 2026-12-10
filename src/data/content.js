@@ -11,10 +11,10 @@ export const categories = ['Bridal', 'Traditional', 'Arabic', 'Contemporary'];
 export const portfolio = [];
 export const heroPhoto = null;
 export const portrait = {
-  src: '/images/siddharth-portrait.webp',
+  src: '/images/siddharth-cutout.webp',
   alt: 'Siddharth wearing a checked jacket',
   width: 1080,
-  height: 1440,
+  height: 904,
 };
 
 // Approved entries use { quote, name, source }.
