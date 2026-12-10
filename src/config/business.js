@@ -5,7 +5,7 @@ export const business = {
   address: 'Near SMRCK College, Bazar Samiti, Begampur',
   postalCode: '848101',
   phone: '',
-  whatsapp: '',
+  whatsapp: '+919155760536',
   email: '',
   maps: '',
   instagramHandle: '@mehndi_by_siddharth1',

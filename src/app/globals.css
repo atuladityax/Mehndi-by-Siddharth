@@ -27,7 +27,7 @@ section, [id] { scroll-margin-top: 6rem; }
 .skip { position: fixed; left: 1rem; z-index: 20; padding: .65rem 1rem; transform: translateY(-150%); background: var(--paper); color: var(--wine); }
 .skip:focus { transform: translateY(.5rem); }
 .site-header { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); }
-.header-inner, .nav, .wordmark, .actions, .location, .text-link, .directory-links { display: flex; align-items: center; }
+.header-inner, .nav, .wordmark, .actions, .location, .text-link { display: flex; align-items: center; }
 .header-inner { justify-content: space-between; min-height: 4.7rem; gap: 1.25rem; }
 .wordmark { gap: .5rem; color: var(--wine); font: 700 1.65rem/1 var(--serif); white-space: nowrap; }
 .wordmark svg { flex: 0 0 2rem; width: 2rem; height: 2rem; }
@@ -116,7 +116,6 @@ section, [id] { scroll-margin-top: 6rem; }
 .accordion p { color: var(--muted); padding: 0 1.25rem 1rem 0; }
 .contact address { display: flex; gap: .6rem; font-style: normal; }
 .contact address svg { flex-shrink: 0; color: var(--wine); }
-.directory-links { flex-wrap: wrap; column-gap: .9rem; margin-top: 1rem; }
 .enquiry { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
 .enquiry label { display: grid; gap: .35rem; font-weight: 600; font-size: .875rem; }
 .enquiry input, .enquiry select, .enquiry textarea { min-height: 44px; padding: .65rem; border: 1px solid #ab9179; background: var(--paper); width: 100%; font-size: 1rem; }

@@ -22,7 +22,7 @@ const questions = [
 ];
 
 const steps = [
-  ['Get in touch', chat ? 'Send Siddharth a message on WhatsApp.' : 'Enquire through one of the linked business profiles.'],
+  ['Get in touch', chat ? 'Send Siddharth a message on WhatsApp.' : 'Enquire through Instagram.'],
   ['Share your plans', 'Send your date, venue and any design references.'],
   ['Discuss the details', 'Check availability and get a quote.'],
   ['Confirm your date', 'Finalise the booking directly with Siddharth.'],
@@ -64,7 +64,7 @@ function StructuredData() {
 export default function Home() {
   return <>
     <a className="skip" href="#main">Skip to content</a>
-    <Header hasReviews={testimonials.length > 0} />
+    <Header bookingLink={chat || '#contact'} hasReviews={testimonials.length > 0} />
     <main id="main">
       <StructuredData />
       <section className="hero" id="home">
@@ -103,7 +103,7 @@ export default function Home() {
               {service.photo ? <Visual photo={service.photo} sizes="(max-width: 700px) 100vw, 25vw" /> : <Flower />}
               <h3>{service.name}</h3>
               <p>{service.description}</p>
-              <a className="text-link" href={serviceLink(service)}>{chat ? 'Enquire on WhatsApp' : 'Enquire on Justdial'}<span className="sr-only"> about {service.name}</span></a>
+              <a className="text-link" href={serviceLink(service)}>{chat ? 'Enquire on WhatsApp' : 'Enquire for pricing'}<span className="sr-only"> about {service.name}</span></a>
             </article>)}
           </div>
         </div>
@@ -187,17 +187,13 @@ export default function Home() {
           </div>
           <div>
             <div className="actions">
-              <a className="button primary" href={chat || business.justdial}><MessageCircle size={18} aria-hidden="true" /> {chat ? 'Chat on WhatsApp' : 'Enquire on Justdial'}</a>
+              {chat && <a className="button primary" href={chat}><MessageCircle size={18} aria-hidden="true" /> Chat on WhatsApp</a>}
               {business.phone && <a className="button outline" href={`tel:${business.phone}`}><Phone size={18} aria-hidden="true" /> Call {business.phone}</a>}
               {emailLink && <a className="button outline" href={emailLink}><Mail size={18} aria-hidden="true" /> Send email</a>}
               {business.maps && <a className="button outline" href={business.maps}><MapPin size={18} aria-hidden="true" /> Get directions</a>}
               <a className="button outline" href={business.instagram}><Camera size={18} aria-hidden="true" /> Instagram</a>
             </div>
             {chat && <Enquiry services={services} />}
-            <div className="directory-links">
-              <a className="text-link" id="review-profile" href={business.justdial}>Read reviews on Justdial</a>
-              <a className="text-link" href={business.weddingHub}>Dream Wedding Hub profile</a>
-            </div>
           </div>
         </div>
       </section>
@@ -208,7 +204,7 @@ export default function Home() {
           <div><a className="wordmark" href="#home"><Flower /><span>Mehndi <i>By Siddharth</i></span></a><p>Bridal and occasion mehndi in Samastipur, Bihar.</p></div>
           <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
-          <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a href={business.justdial}>Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
+          <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a id="review-profile" href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
         </div>
         <p className="copyright">© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
       </div>

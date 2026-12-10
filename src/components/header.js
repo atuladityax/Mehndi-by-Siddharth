@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Flower } from './visual';
 
-export default function Header({ hasReviews }) {
+export default function Header({ bookingLink, hasReviews }) {
   const [open, setOpen] = useState(false);
   const links = [['Home', 'home'], ['About', 'about'], ['Services', 'services'], ['Portfolio', 'portfolio'], ['Reviews', hasReviews ? 'reviews' : 'review-profile'], ['Contact', 'contact']];
 
@@ -21,7 +21,7 @@ export default function Header({ hasReviews }) {
       </button>
       <nav id="site-nav" aria-label="Main navigation" className={open ? 'nav open' : 'nav'}>
         {links.map(([label, id]) => <a href={`#${id}`} key={id} onClick={() => setOpen(false)}>{label}</a>)}
-        <a className="button primary small" href="#contact" onClick={() => setOpen(false)}>Book now</a>
+        <a className="button primary small" href={bookingLink} onClick={() => setOpen(false)}>Book now</a>
       </nav>
     </div>
   </header>;

@@ -12,7 +12,7 @@ export function serviceLink(service) {
   const message = service.id === 'bridal'
     ? bridalMessage
     : `Hello Siddharth, I would like to enquire about ${service.name.toLowerCase()}. Please share your availability and pricing.`;
-  return whatsappLink(message) || business.justdial;
+  return whatsappLink(message) || '#contact';
 }
 
 export const emailLink = business.email
