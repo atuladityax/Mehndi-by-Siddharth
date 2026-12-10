@@ -156,16 +156,59 @@ section, [id] { scroll-margin-top: 6rem; }
   .reel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 620px) {
-  .gallery-grid:has(.gallery-item) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .reel-grid { grid-template-columns: minmax(0, 1fr); max-width: 27rem; margin-inline: auto; }
-  .wrap { width: min(100% - 2rem, 76rem); }
-  .hero-grid, .split { grid-template-columns: 1fr; }
-  .hero h1 { font-size: clamp(3.75rem, 14vw, 5.75rem); }
+  body { line-height: 1.55; }
+  h2 { font-size: clamp(2.35rem, 9vw, 3.3rem); }
+  h3 { font-size: 1.65rem; }
+  section, [id] { scroll-margin-top: 4.35rem; }
+  .wrap { width: calc(100% - 2rem); }
+  .section { padding-block: 2.5rem; }
+  .section-title { margin-bottom: 1.15rem; }
+  .eyebrow { margin-bottom: .5rem; letter-spacing: .13em; }
+  .header-inner { min-height: 3.75rem; gap: .5rem; }
+  .wordmark { gap: .35rem; font-size: clamp(1.2rem, 5.3vw, 1.55rem); white-space: normal; }
+  .wordmark svg { flex-basis: 1.65rem; width: 1.65rem; height: 1.65rem; }
+  .button { min-height: 44px; padding: .58rem .75rem; border-radius: .35rem; }
+  .actions { gap: .5rem; margin-top: 1.15rem; }
+  .hero-grid, .split { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .hero-grid { padding-block: 1.75rem 1.35rem; }
+  .hero h1 { font-size: clamp(3.15rem, 13vw, 5rem); line-height: .86; margin-block: .9rem; }
+  .hero-line { font-size: clamp(1.45rem, 5.8vw, 1.95rem); }
+  .hero-line br { display: none; }
+  .hero-description { margin-top: .5rem; }
+  .instagram-link { margin-top: .25rem; }
   .hero-media { width: min(100%, 25rem); justify-self: center; }
+  .hero-visual { min-height: 0; border-radius: 49% 49% .5rem .5rem / 30% 30% .5rem .5rem; }
+  .hero-visual.photo, .hero-visual.placeholder { aspect-ratio: 6 / 5; }
+  .hero-visual img { object-position: center 65%; }
+  .hero-caption { text-align: left; }
+  .visual.artist-portrait { width: min(100%, 18rem); }
   .artist-mark { display: none; }
-  .wordmark { font-size: clamp(1.2rem, 5.7vw, 1.65rem); white-space: normal; }
-  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-grid, .gallery-grid, .steps { gap: .7rem; }
+  .service-card { gap: .4rem; padding: .75rem; border-radius: .5rem; }
+  .service-card > svg { width: 2rem; height: 2rem; }
+  .service-card p, .service-card .text-link { font-size: .875rem; }
+  .gallery-grid { margin-block: 1rem 1.15rem; }
+  .gallery-grid:has(.gallery-item) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-item { font-size: .875rem; }
+  .steps { margin-block: 1.25rem; }
+  .steps li { padding-top: .65rem; }
+  .step-number { font-size: 1.65rem; }
+  .steps h3 { margin-block: .35rem; }
+  .rating-card { gap: .55rem; }
+  .reel-grid { grid-template-columns: minmax(0, 1fr); max-width: 23rem; margin-inline: auto; gap: .85rem; }
+  .reel-card iframe { min-height: 31rem; }
+  .contact .actions { margin-top: 0; }
+  .contact-map { height: 15rem; }
+  .enquiry { gap: .75rem; margin-top: 1rem; }
+  .enquiry input, .enquiry select, .enquiry textarea { min-width: 0; border-radius: .3rem; }
+  .site-footer { padding-top: 2rem; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .75rem; }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .footer-grid > div:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .75rem; }
+  .footer-grid > div:last-child h2 { grid-column: 1 / -1; }
+  .coffee-tip { margin-top: 1rem; }
+  .copyright { margin-top: 1.25rem; padding-right: 3rem; }
+  .floating-chat { width: 3rem; height: 3rem; bottom: max(.75rem, env(safe-area-inset-bottom)); right: .75rem; }
 }
 @media (max-width: 375px) {
   .service-grid, .enquiry { grid-template-columns: 1fr; }

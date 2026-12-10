@@ -63,7 +63,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow location"><MapPin size={15} aria-hidden="true" /> Samastipur, Bihar</p>
             <h1>Mehndi <em>By Siddharth</em></h1>
-            <p className="hero-line">Tradition in every stroke,<br />elegance in every design.</p>
+            <p className="hero-line">Tradition in every stroke,<br /> elegance in every design.</p>
             <p className="hero-description">Bridal and occasion mehndi in Samastipur, Bihar.</p>
             <div className="actions">
               <a className="button primary" href={chat || '#contact'}><MessageCircle size={19} aria-hidden="true" /> {chat ? 'Book on WhatsApp' : 'Enquire for your event'}</a>
