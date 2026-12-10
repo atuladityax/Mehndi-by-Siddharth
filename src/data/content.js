@@ -9,6 +9,14 @@ export const categories = ['Bridal', 'Traditional', 'Arabic', 'Contemporary'];
 
 // Approved entries use { src, alt, width, height, category, title }.
 export const portfolio = [];
+const rosePalmPhoto = {
+  src: '/images/rose-palm-mehndi.webp',
+  alt: 'Dark red rose and paisley mehndi on palms resting against embroidered fabric',
+  width: 956, height: 1320, category: 'Bridal',
+  title: 'Rose motifs', credit: 'Syed Qaarif Andrabi',
+  source: 'https://www.pexels.com/photo/woman-with-henna-on-hands-17343897/',
+};
+
 export const inspirationPhotos = [
   {
     src: '/images/wedding-motif-mehndi.webp',
@@ -22,12 +30,7 @@ export const inspirationPhotos = [
     width: 880, height: 1320, category: 'Traditional',
     title: 'Paisley and lattice', credit: 'Darshan Dave',
   },
-  {
-    src: '/images/rose-palm-mehndi.webp',
-    alt: 'Dark red rose and paisley mehndi on palms resting against embroidered fabric',
-    width: 956, height: 1320, category: 'Bridal',
-    title: 'Rose motifs', credit: 'Syed Qaarif Andrabi',
-  },
+  rosePalmPhoto,
   {
     src: '/images/figurative-palm-mehndi.webp',
     alt: 'Two raised hands with detailed portrait and floral motifs in fresh henna',
@@ -41,14 +44,7 @@ export const inspirationPhotos = [
     title: 'Floral foot mehndi', credit: 'Vijay Deep Singh',
   },
 ];
-export const heroPhoto = {
-  src: '/images/bridal-mehndi-marigolds.webp',
-  alt: 'Bridal foot mehndi with fine lattice patterns framed by orange and yellow marigolds',
-  width: 960,
-  height: 1440,
-  credit: 'Anil Sharma',
-  source: 'https://www.pexels.com/photo/intricate-henna-design-on-bride-s-feet-with-marigold-flowers-30868063/',
-};
+export const heroPhoto = rosePalmPhoto;
 export const portrait = {
   src: '/images/siddharth-cutout.webp',
   alt: 'Siddharth wearing a checked jacket',
