@@ -14,7 +14,7 @@ export function Flower({ className = '' }) {
 
 export function Visual({ photo, label, className = '', priority = false, sizes = '(max-width: 720px) 100vw, 50vw' }) {
   if (photo) {
-    return <figure className={`visual photo ${className}`} style={{ aspectRatio: `${photo.width} / ${photo.height}` }}>
+    return <figure className={`visual photo ${className}`} style={{ '--photo-ratio': `${photo.width} / ${photo.height}` }}>
       <Image src={asset(photo.src)} alt={photo.alt} width={photo.width} height={photo.height} sizes={sizes} preload={priority} />
     </figure>;
   }

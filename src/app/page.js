@@ -86,7 +86,7 @@ export default function Home() {
 
       <section className="section" id="about">
         <div className="wrap split">
-          {portrait ? <Visual photo={portrait} /> : <div className="artist-mark" aria-hidden="true"><Flower /></div>}
+          {portrait ? <Visual photo={portrait} className="artist-portrait" /> : <div className="artist-mark" aria-hidden="true"><Flower /></div>}
           <div>
             <SectionTitle eyebrow="The artist" title="Meet Siddharth" />
             <p>Siddharth is a mehndi artist based in Begampur, Samastipur. His listed work includes bridal mehndi and designs for the hands, feet and legs.</p>
