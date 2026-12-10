@@ -6,6 +6,7 @@ export const business = {
   postalCode: '848101',
   phone: '',
   whatsapp: '+919155760536',
+  coffeeTip: { upiId: 'atuladityax@slc', payeeName: 'Atul Aditya', amount: 100 },
   email: '',
   maps: 'https://maps.app.goo.gl/mMv92WSpsNCET2qSA',
   mapEmbed: 'https://maps.google.com/maps?q=25.8770578%2C85.7962462&z=16&output=embed',

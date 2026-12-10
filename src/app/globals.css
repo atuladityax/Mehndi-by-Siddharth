@@ -140,6 +140,7 @@ section, [id] { scroll-margin-top: 6rem; }
 .footer-grid h2 { margin-bottom: .5rem; font: 700 .875rem/1.4 "Inter Variable", sans-serif; letter-spacing: normal; color: #f3d6a2; }
 .footer-grid div > a:not(.wordmark), .footer-grid nav a { display: flex; align-items: center; gap: .4rem; min-height: 2.75rem; font-size: .875rem; }
 .copyright { border-top: 1px solid #71615a; margin-top: 2rem; padding-top: 1rem; font-size: .85rem; }
+.coffee-tip { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1.5rem; font-size: .875rem; }
 .floating-chat { position: fixed; z-index: 4; right: 1rem; bottom: 1rem; display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 50%; background: var(--green); color: white; box-shadow: 0 2px 12px #30241f38; }
 
 @media (max-width: 840px) {

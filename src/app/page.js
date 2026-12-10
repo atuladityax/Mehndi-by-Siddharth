@@ -1,4 +1,4 @@
-import { CalendarDays, Camera, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { CalendarDays, Camera, Coffee, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import Header from '../components/header';
 import Gallery from '../components/sections/gallery';
 import Enquiry from '../components/sections/enquiry';
@@ -9,6 +9,8 @@ import { emailLink, serviceLink, whatsappLink } from '../utils/contact';
 
 const address = `${business.address}, ${business.locality}, ${business.region} ${business.postalCode}`;
 const chat = whatsappLink();
+const { upiId, payeeName, amount } = business.coffeeTip;
+const coffeeLink = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(payeeName)}&am=${amount.toFixed(2)}&cu=INR&tn=Coffee%20tip`;
 
 const steps = [
   ['Get in touch', chat ? 'Send Siddharth a message on WhatsApp.' : 'Enquire through Instagram.'],
@@ -205,6 +207,10 @@ export default function Home() {
           <nav aria-label="Footer navigation"><h2>Explore</h2><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#video-highlights">Video highlights</a><a href="#contact">Contact</a></nav>
           <nav aria-label="Mehndi services"><h2>Services</h2>{services.map(({ id, name }) => <a key={id} href={`#${id}`}>{name}</a>)}</nav>
           <div><h2>Find Siddharth</h2><a href={business.instagram}><Camera size={16} aria-hidden="true" /> Instagram</a>{chat && <a href={chat}><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>}<a href={business.justdial}>Reviews on Justdial</a><a href={business.weddingHub}>Dream Wedding Hub</a></div>
+        </div>
+        <div className="coffee-tip">
+          <a className="button light" href={coffeeLink} aria-describedby="coffee-upi"><Coffee size={18} aria-hidden="true" /> Buy me a coffee · ₹{amount}</a>
+          <p id="coffee-upi">UPI ID: {upiId}</p>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Havop. All rights reserved.</p>
       </div>
