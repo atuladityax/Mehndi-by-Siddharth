@@ -69,7 +69,10 @@ export default function Home() {
             </div>
             <a className="text-link instagram-link" href={business.instagram}><Camera size={17} aria-hidden="true" /> {business.instagramHandle}</a>
           </div>
-          <Visual photo={heroPhoto} label="Bridal photograph · development placeholder" className="hero-visual" priority />
+          <div className="hero-media">
+            <Visual photo={heroPhoto} label="Bridal photograph · development placeholder" className="hero-visual" priority />
+            {heroPhoto?.credit && <p className="hero-credit">Style inspiration · <a href={heroPhoto.source}>{heroPhoto.credit} on Pexels</a></p>}
+          </div>
         </div>
       </section>
 

@@ -41,7 +41,14 @@ export const inspirationPhotos = [
     title: 'Floral foot mehndi', credit: 'Vijay Deep Singh',
   },
 ];
-export const heroPhoto = null;
+export const heroPhoto = {
+  src: '/images/bridal-mehndi-marigolds.webp',
+  alt: 'Bridal foot mehndi with fine lattice patterns framed by orange and yellow marigolds',
+  width: 960,
+  height: 1440,
+  credit: 'Anil Sharma',
+  source: 'https://www.pexels.com/photo/intricate-henna-design-on-bride-s-feet-with-marigold-flowers-30868063/',
+};
 export const portrait = {
   src: '/images/siddharth-cutout.webp',
   alt: 'Siddharth wearing a checked jacket',
